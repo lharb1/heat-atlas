@@ -16,13 +16,6 @@ h1,h2,h3,h4,.brand{font-family:var(--head)}
 .btn{border:2px solid var(--ink);border-radius:8px}
 .primary,.btn.light:hover{background:var(--ink);color:#fff}
 .outline{background:#fff;color:var(--ink)}
-.scale{display:grid;grid-template-rows:1.5fr 1fr 1fr 1fr 1.6fr;min-height:340px;border:2px solid var(--ink);border-radius:14px;overflow:hidden}
-.scale b{display:flex;align-items:center;padding:0 1.4rem;font:800 1.2rem var(--head);letter-spacing:-.01em}
-.scale b:nth-child(1){background:#ffd60a}
-.scale b:nth-child(2){background:#ffa23a}
-.scale b:nth-child(3){background:#f26a2e}
-.scale b:nth-child(4){background:#c1275a;color:#fff}
-.scale b:nth-child(5){background:#3b1c6e;color:#fff}
 .mapband,.climate{background:var(--tint);border-block:2px solid var(--ink)}
 .citylink{margin:18px 0 0;font-weight:700}
 .safetygrid article{background:#fff;border:2px solid var(--ink);border-radius:12px}
@@ -57,4 +50,9 @@ footer{background:var(--ink);border:0}
 .tract-map path:hover,.tract-map .selected{stroke:var(--ink)}
 .tract-panel select{border:2px solid var(--ink);color:var(--ink)}
 .tract-panel strong,.tract-panel h4{font-family:var(--head);color:var(--ink)}
-@media(max-width:680px){.scale{min-height:240px}.scale b{font-size:1rem}}
+#tempWidget{background:#fff;border:2px solid var(--ink);border-top:12px solid var(--hot);border-radius:14px;padding:22px 26px}
+#tempWidget h2{font-size:1.1rem;margin:0}
+#tempWidget p{margin:.3rem 0}
+.temp{font:800 4.5rem/1 var(--head);margin:.4rem 0}
+.level{font-weight:700;margin-top:.7rem}
+.credit{font-size:.8rem}

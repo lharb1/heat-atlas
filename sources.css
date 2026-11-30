@@ -3,7 +3,6 @@ body{margin:0;font:17px/1.6 "Helvetica Neue",Arial,sans-serif;color:#1b1b1b;back
 a{color:#005ea2}a:visited{color:#54278f}
 :focus-visible{outline:3px solid #2491ff;outline-offset:2px}
 .skip{position:absolute;left:8px;top:-100px;background:#fff;padding:8px;z-index:5}.skip:focus{top:6px}
-.notice{background:#f0f0f0;font-size:.85rem;padding:6px 0}
 .wrap{width:min(960px,92%);margin:auto}
 .top{background:#162e51;color:#fff}
 .top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px}

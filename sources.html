@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data and sources | Heat Atlas</title>
 <meta name="description" content="Every dataset, city service, health guide and research article used in the Heat Atlas guide to heat relief in Philadelphia.">
-<link rel="stylesheet" href="sources.css?v=2">
+<link rel="stylesheet" href="sources.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,8 +28,10 @@
 <p class="about">The numbers and locations behind the relief directory and the heat map.</p>
 <ul class="src">
 <li><a href="https://open-meteo.com/">Open-Meteo weather forecast API</a><small>Open-Meteo.com</small>Current temperature, “feels like” temperature and today’s high in the temperature box.</li>
-<li><a href="https://opendataphilly.org/datasets/heat-vulnerability-by-census-tract/">Heat Vulnerability Index by Census Tract</a><small>Philadelphia Department of Public Health, via OpenDataPhilly</small>Heat exposure scores for 2017–2019, used to color each tract on the heat map. The score combines day and night surface temperature, vegetation, reflectivity and building density.</li>
-<li><a href="https://data.census.gov/table/ACSDT5Y2019.B19013">American Community Survey, Table B19013: Median Household Income</a><small>U.S. Census Bureau, 2015–2019 five-year estimates, in 2019 dollars</small>Household income for each census tract, shown with a margin of error where available.</li>
+<li><a href="https://opendataphilly.org/datasets/philadelphia-neighborhoods/">Philadelphia neighborhoods</a><small>Abaca Labs, via OpenDataPhilly (CC BY 4.0)</small>Boundaries and names of the 159 neighborhoods on the heat map.</li>
+<li><a href="https://censusreporter.org">Census Reporter</a><small>Census Reporter, using U.S. Census Bureau data</small>A free way to load the American Community Survey income table by census tract.</li>
+<li><a href="https://opendataphilly.org/datasets/heat-vulnerability-by-census-tract/">Heat Vulnerability Index by Census Tract</a><small>Philadelphia Department of Public Health, via OpenDataPhilly</small>Heat exposure scores for 2017–2019, averaged within each neighborhood to color the heat map. The score combines day and night surface temperature, vegetation, reflectivity and building density.</li>
+<li><a href="https://data.census.gov/table/ACSDT5Y2019.B19013">American Community Survey, Table B19013: Median Household Income</a><small>U.S. Census Bureau, 2015–2019 five-year estimates, in 2019 dollars</small>Household income for each census tract. The map averages tract values into neighborhoods and does not show margins of error.</li>
 <li><a href="https://groundworkbusinessadvisory.com/where-to-open/pennsylvania/philadelphia-county/">Saved ACS tract table</a><small>Groundwork Business Advisory</small>Backup income estimates for designated Opportunity Zone tracts. The map uses these when the Census service cannot be reached.</li>
 <li><a href="https://opendataphilly.org/datasets/ppr-swimming-pools/">Swimming pools inventory</a><small>Philadelphia Parks &amp; Recreation, via OpenDataPhilly</small>Pool names and locations in the Find heat relief directory.</li>
 <li><a href="https://opendataphilly.org/datasets/ppr-spraygrounds/">Spraygrounds inventory</a><small>Philadelphia Parks &amp; Recreation, via OpenDataPhilly</small>Sprayground names and locations in the directory.</li>
@@ -87,7 +89,7 @@
 <h2 id="limits">Limits of the data</h2>
 <div class="limits"><ul>
 <li>The heat index describes outdoor conditions in 2017–2019. It does not show today’s temperature.</li>
-<li>Income figures are estimates and come with a margin of error. The backup income layer covers only some tracts, so it cannot represent the whole city.</li>
+<li>Neighborhood income is an approximate average of Census tract estimates, not an official neighborhood median. A neighborhood with no usable estimate is filled in from nearby neighborhoods and marked “estimated.”</li>
 <li>Hours, closures and water availability change. Confirm with the operator before you travel. A listing does not mean a place is open as a cooling center.</li>
 <li>The temperature box shows a weather-model estimate for central Philadelphia. Your block may be hotter or cooler, and it is not an official heat alert.</li>
 <li>Distances are straight-line estimates, not walking or driving routes.</li>

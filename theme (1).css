@@ -1,0 +1,70 @@
+:root{font-family:"Helvetica Neue",Arial,sans-serif;color:#1b1b1b;background:#fff}
+body{background:#fff}
+a{color:#005ea2}
+:focus-visible{outline:3px solid #2491ff;outline-offset:2px}
+h1,h2,h3,h4,.brand{font-family:inherit;letter-spacing:0}
+.mast{background:#162e51;border:0}
+.mast .brand,.mast nav a,.region{color:#fff}
+.brand{font-size:1.4rem;font-weight:700}
+.brand svg{width:26px;height:26px}
+.mast nav a{font-weight:400;padding:6px 0;border-bottom:3px solid transparent}
+.mast nav a:hover{text-decoration:none;border-color:#fdb81e}
+.intro{background:#f0f0f0;border-bottom:1px solid #dfe1e2}
+.hero h1{font-size:2.5rem;font-weight:700;line-height:1.15;color:#162e51}
+.deck{font-size:1.15rem;color:#1b1b1b}
+.kicker{display:none}
+.btn{border:2px solid #005ea2;border-radius:4px;font-weight:700}
+.primary,.btn.light:hover{background:#005ea2;color:#fff}
+.outline{background:#fff;color:#005ea2}
+.block h2{font-size:1.6rem;font-weight:700;line-height:1.2;color:#162e51;border-top:4px solid #162e51;padding-top:12px}
+.sectionhead{display:block}
+.sectionhead>p{max-width:none;margin:.5rem 0 0;color:#1b1b1b}
+.mapband{background:#f0f0f0;border-block:1px solid #dfe1e2}
+.safetygrid article{background:#fff;border:1px solid #a9aeb1;border-radius:0}
+.safetygrid article.emergency{background:#fdecea;border-color:#d83933;border-left-width:8px}
+.safetygrid h3{font-size:1.15rem;color:#162e51}
+.citylink{margin:18px 0 0;font-weight:700}
+footer{background:#f0f0f0;border:0}
+.foot,.foot a,.foot>a:last-child,.foot .brand{color:#1b1b1b}
+#finderMount{color:#1b1b1b}
+.hf-input{border:1px solid #565c65;border-radius:4px}
+#finderMount .hf-geo{background:#005ea2;border-color:#005ea2;border-radius:4px}
+#finderMount .hf-more{background:#fff;color:#005ea2;border:2px solid #005ea2;border-radius:4px}
+#finderMount .hf-filters button{border:1px solid #565c65;border-radius:4px;color:#1b1b1b;background:#fff}
+#finderMount .hf-filters button[aria-pressed="true"]{background:#162e51;border-color:#162e51;color:#fff}
+#finderMount .hf-place{border-top:1px solid #dfe1e2}
+#finderMount .hf-icon{background:#e7f6f8;color:#162e51;border-radius:4px}
+#finderMount .hf-meta{color:#565c65}
+#finderMount .hf-summary,#finderMount .hf-note,#finderMount .hf-address{color:#454545}
+#finderMount .hf-info h3{font-family:inherit;font-weight:700;letter-spacing:0}
+#finderMount a{color:#005ea2}
+#finderMount .hf-emergency{background:#e7f6f8;border-left:8px solid #00bde3}
+.tract-layout{background:#fff;border:1px solid #a9aeb1;border-radius:0}
+.tract-map{background-color:#f0f0f0;background-image:none;border-radius:0}
+.tract-map path{stroke:#fff}
+.tract-map path:hover,.tract-map .selected{stroke:#1b1b1b}
+.tract-panel select{border:1px solid #565c65;border-radius:4px;color:#1b1b1b}
+.tract-panel strong,.tract-panel h4{font-family:inherit;color:#162e51}
+#tempWidget{background:#fff;border:1px solid #a9aeb1;border-top:8px solid #f26a2e;padding:20px 24px}
+#tempWidget h2{font-size:1.1rem;margin:0}
+#tempWidget p{margin:.3rem 0}
+.temp{font-size:3.5rem;font-weight:700;line-height:1.1}
+.level{font-weight:700}
+.credit{font-size:.8rem}
+@media(max-width:680px){.hero h1{font-size:2rem}}
+.read{max-width:760px}
+.read p,.read li{font-size:1.05rem}
+.stats,.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+.stat,.card{border:1px solid #a9aeb1;background:#fff;padding:16px 20px}
+.stat{border-top:6px solid #f26a2e}
+.stat b{display:block;font-size:2rem;line-height:1.15;color:#162e51}
+.card h3{margin:0 0 6px;font-size:1.15rem;color:#162e51}
+.band{background:#e7f6f8;border-block:1px solid #dfe1e2}
+.callout{border-left:8px solid #f26a2e;background:#fff;padding:14px 20px;margin:20px 0}
+.src-note{font-size:.88rem}
+@media(max-width:680px){.stats,.cards{grid-template-columns:1fr}}
+.chart{margin:20px 0;background:#fff;border:1px solid #a9aeb1;padding:16px 20px}
+.chart svg{display:block;width:100%;max-width:640px;height:auto}
+.chart figcaption{font-size:.88rem;margin-top:8px}
+.terms dt{font-weight:700;color:#162e51;margin-top:12px}
+.terms dd{margin:2px 0 0}

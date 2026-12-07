@@ -32,10 +32,12 @@
       h.income = near.reduce((t,[,k]) => t + k.income, 0) / near.length;
       h.est = true;
     }
+    hoods.forEach((h,i) => { if (h.el) h.el.classList.toggle('est', h.est); if (select.options[i]) select.options[i].text = h.name + (h.est ? ' (income estimated)' : ''); });
   }
   function update() {
     const h = hoods[select.value];
-    details.innerHTML = '<h4>' + h.name + '</h4><p>Heat exposure score <strong>' + h.heat.toFixed(2) + '</strong></p><p>Median household income (approximate) <strong>' + dollars(h.income) + '</strong>' + (h.est ? '<br><small>Estimated from nearby neighborhoods</small>' : '') + '</p>';
+    const rank = hoods.filter(x => x.heat < h.heat).length;
+    details.innerHTML = '<h4>' + h.name + '</h4><p>Heat exposure score <strong>' + h.heat.toFixed(2) + '</strong><br><small>Hotter than ' + rank + ' of ' + hoods.length + ' neighborhoods. A score of 0 is about the average Philadelphia census tract; higher is hotter and lower is cooler.</small></p><p>Median household income (approximate) <strong>' + dollars(h.income) + '</strong>' + (h.est ? '<br><small>Estimated from nearby neighborhoods</small>' : '') + '</p>';
     hoods.forEach((x,i) => x.el.classList.toggle('selected', i === Number(select.value)));
     map.append(h.el);
   }
@@ -54,6 +56,8 @@
       for (const h of hoods) h.el.setAttribute('fill', colors[cuts.filter(c => get(h) > c).length]);
       key.innerHTML = 'Lower ' + (mode ? 'income' : 'exposure') + ' ' + colors.map(c => '<i style="background:' + c + '"></i>').join('') + ' Higher';
     }
+    const nEst = hoods.filter(h => h.est).length;
+    if (nEst) key.innerHTML += '<span>Dashed outline: income estimated from nearby neighborhoods (' + nEst + ' of ' + hoods.length + ').</span>';
     update();
   }
   async function json(url) {

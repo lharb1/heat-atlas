@@ -68,3 +68,12 @@ footer{background:#f0f0f0;border:0}
 .chart figcaption{font-size:.88rem;margin-top:8px}
 .terms dt{font-weight:700;color:#162e51;margin-top:12px}
 .terms dd{margin:2px 0 0}
+.tract-map path.est{stroke:#1b1b1b;stroke-width:.8;stroke-dasharray:2 1.5}
+.question{margin-top:22px;max-width:560px;background:#fff;border-left:8px solid #f26a2e;padding:12px 18px}
+.question b{display:block;color:#162e51}
+.question p{margin:4px 0 0}
+.tablewrap{overflow-x:auto;margin:20px 0}
+.compare{border-collapse:collapse;width:100%;min-width:620px;background:#fff}
+.compare th,.compare td{border:1px solid #a9aeb1;padding:10px 12px;text-align:left;vertical-align:top}
+.compare thead th{background:#162e51;color:#fff}
+.compare tbody th{background:#e7f6f8;width:18%}

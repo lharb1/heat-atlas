@@ -77,3 +77,24 @@ footer{background:#f0f0f0;border:0}
 .compare th,.compare td{border:1px solid #a9aeb1;padding:10px 12px;text-align:left;vertical-align:top}
 .compare thead th{background:#162e51;color:#fff}
 .compare tbody th{background:#e7f6f8;width:18%}
+.mast nav a[aria-current]{border-color:#fdb81e;font-weight:700}
+.story{background:#e7f6f8;border-bottom:1px solid #dfe1e2}
+.story .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 0}
+.story span{font-weight:700;color:#162e51}
+.story ol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.story a{display:inline-block;padding:6px 14px;border:1px solid #162e51;border-radius:20px;background:#fff;color:#162e51;text-decoration:none}
+.story a[aria-current]{background:#162e51;color:#fff}
+.leadin{padding-top:22px;font-size:1.15rem;max-width:860px;margin-right:auto}
+.leadin p{margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0}
+.stepcard{display:block;text-decoration:none;color:#1b1b1b;border:1px solid #a9aeb1;border-top:6px solid #f26a2e;background:#fff;padding:16px 20px}
+.stepcard:hover{background:#e7f6f8}
+.stepcard small{color:#565c65}
+.stepcard b{display:block;font-size:1.25rem;color:#162e51;margin:2px 0 6px}
+.pager{display:grid;grid-template-columns:1fr 2fr;gap:16px;margin:40px auto}
+.pager a{display:block;text-decoration:none;color:#1b1b1b;border:1px solid #a9aeb1;background:#fff;padding:14px 20px}
+.pager a:hover{background:#e7f6f8}
+.pager small{color:#565c65;display:block}
+.pager b{display:block;color:#162e51;font-size:1.15rem}
+.pager .next{border-left:8px solid #f26a2e}
+@media(max-width:680px){.steps,.pager{grid-template-columns:1fr}}
